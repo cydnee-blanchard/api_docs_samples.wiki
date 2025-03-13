@@ -34,6 +34,7 @@ you can use the balance request to find out what is the available amount on a cr
 Endpoint for this operation:
 `{{baseUrl}}/v1/balance`
 
+#### Responses
 Responses will return standard code.
 *Response Code:* `200: OK`
 
@@ -59,3 +60,6 @@ Responses will return standard code.
         `}`
     `]`
 `}`
+
+#### Parameters:
+<parameter 1> - when you should use it, type (optional/mandatory), does it use prefixed values, enter an example
