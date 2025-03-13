@@ -27,3 +27,35 @@ as a developer using the Stripe API you can:
 - create events
 - etc
 
+### Balance
+you can use the balance request to find out what is the available amount on a credit card
+
+`GET` operation is the only possible type for this request
+Endpoint for this operation:
+`{{baseUrl}}/v1/balance`
+
+Responses will return standard code.
+*Response Code:* `200: OK`
+
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
